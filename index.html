@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>NF Agora: nota fiscal de serviço pelo celular</title>
+<meta name="description" content="Aplicativo em desenvolvimento para emitir nota fiscal de serviço pelo celular, em nome da sua empresa. Em breve para iPhone e Android.">
+<meta name="theme-color" content="#0b6e4f">
+<link rel="canonical" href="https://cedu360.github.io/nfagora/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="NF Agora: nota fiscal de serviço pelo celular">
+<meta property="og:description" content="Escolha o cliente, confira o valor e emita em nome da sua empresa. Em breve para iPhone e Android.">
+<meta property="og:url" content="https://cedu360.github.io/nfagora/">
+<meta property="og:image" content="https://cedu360.github.io/nfagora/img/compartilhar.png">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="faixa topo">
+  <nav aria-label="Principal">
+    <span class="marca"><img src="img/icone.svg" alt="" width="40" height="40">NF Agora</span>
+    <a href="#perguntas">Perguntas</a>
+  </nav>
+  <div class="capa">
+    <div>
+      <h1>A nota do seu serviço, emitida pelo celular</h1>
+      <p class="lead">Escolha o cliente, confira o valor e emita em nome da sua empresa. Depois, mande a nota para o cliente ali mesmo.</p>
+      <a class="botao" href="#como">Ver como vai funcionar</a>
+      <p class="aviso">Em desenvolvimento. O aplicativo ainda não emite notas e chega em breve para iPhone e Android.</p>
+    </div>
+    <div class="cena">
+      <div class="nota" role="img" aria-label="Exemplo de nota de serviço número 128, de R$ 60,00, para João Pereira">
+        <b>Nota de serviço</b>Número 128
+        <dl>
+          <div><dt>Quem emite</dt><dd>Serviços Exemplo Ltda</dd></div>
+          <div><dt>Cliente</dt><dd>João Pereira</dd></div>
+          <div><dt>Serviço</dt><dd>Corte de cabelo</dd></div>
+          <div><dt>Valor</dt><dd class="total">R$ 60,00</dd></div>
+        </dl>
+      </div>
+      <img class="fone" src="img/notas.webp" width="822" height="1740" alt="Tela do aplicativo com o botão Emitir nota e a lista das notas de dezembro">
+    </div>
+  </div>
+</header>
+<div class="serra" aria-hidden="true"></div>
+
+<main>
+<section class="faixa" id="como">
+  <h2>Do serviço feito à nota enviada</h2>
+  <ol class="passos">
+    <li><h3>Preencha</h3><p>Informe o cliente, o serviço e o valor. O que você já usou fica salvo para a próxima.</p>
+      <div class="tela"><img src="img/emitir.webp" width="822" height="1740" loading="lazy" alt="Tela Emitir nota, com CPF, nome do cliente, serviço, valor e dia"></div></li>
+    <li><h3>Confira</h3><p>Veja tudo em uma tela só antes de emitir, porque nota emitida não pode ser editada.</p>
+      <div class="tela"><img src="img/conferir.webp" width="822" height="1740" loading="lazy" alt="Tela Conferir, com o valor de R$ 60,00 e os dados da nota"></div></li>
+    <li><h3>Envie</h3><p>Mande a nota ao cliente, abra o PDF ou repita a nota para o mesmo cliente.</p>
+      <div class="tela"><img src="img/emitida.webp" width="822" height="1740" loading="lazy" alt="Tela Nota emitida, com o botão Enviar ao cliente"></div></li>
+  </ol>
+</section>
+
+<section class="faixa erro">
+  <div>
+    <h2>Se a nota não passar, o app mostra o que corrigir</h2>
+    <p class="lead">Em vez de um código de rejeição, você lê o motivo em português e corrige só o campo errado. O resto da nota continua preenchido.</p>
+  </div>
+  <div class="janela"><img src="img/corrigir.webp" width="822" height="1740" loading="lazy" alt="Tela avisando que o CEP do cliente não é da cidade informada, com os campos para corrigir"></div>
+</section>
+
+<section class="faixa precisa">
+  <div>
+    <h2>O que você vai precisar</h2>
+    <p class="lead">Se a empresa já tem contador, ele provavelmente resolve os três com você.</p>
+  </div>
+  <ul class="itens">
+    <li><h3>O CNPJ da sua empresa</h3><p>A nota sai no nome dela. Dá para cadastrar mais de uma empresa e as filiais de cada uma.</p></li>
+    <li><h3>Um certificado digital e-CNPJ do tipo A1</h3><p>É um arquivo que termina em .pfx ou .p12 e assina as notas. O A3, de cartão ou token, não funciona no app.</p></li>
+    <li><h3>O código do serviço e os impostos</h3><p>Confirme com o contador antes da primeira nota. Depois, o app usa os mesmos dados nas próximas.</p></li>
+  </ul>
+</section>
+
+<section class="faixa seguro">
+  <h2>O certificado é a assinatura da sua empresa. O app cuida dele assim.</h2>
+  <ul class="itens">
+    <li><h3>Guardado com criptografia</h3><p>O arquivo e a senha ficam cifrados no servidor, nunca no celular.</p></li>
+    <li><h3>A senha não volta a aparecer</h3><p>Depois do envio, nenhuma tela mostra a senha nem devolve o arquivo.</p></li>
+    <li><h3>Cada empresa com o seu</h3><p>Suas notas são assinadas só com o certificado da sua própria empresa.</p></li>
+    <li><h3>Equipe com acesso limitado</h3><p>Convide quem trabalha com você e escolha quais filiais cada pessoa pode ver.</p></li>
+  </ul>
+</section>
+
+<section class="faixa precisa" id="perguntas">
+  <h2>Perguntas comuns</h2>
+  <div>
+    <details open><summary>Já posso baixar e usar?</summary><p>Ainda não. O NF Agora está em desenvolvimento e vai sair para iPhone e Android.</p></details>
+    <details><summary>Vai emitir nota de venda de produto?</summary><p>O plano é começar pela nota de serviço (NFS-e) e depois incluir a nota de mercadoria (NF-e).</p></details>
+    <details><summary>Sou MEI. Preciso do certificado?</summary><p>Para emitir pelo NF Agora, sim. A lei não obriga todo MEI a ter um certificado digital, então confira se você já tem um A1 antes de comprar.</p></details>
+    <details><summary>O NF Agora é do governo?</summary><p>Não. É um aplicativo independente, sem vínculo com a Receita Federal, os estados ou as prefeituras.</p></details>
+    <details><summary>Ele substitui o contador?</summary><p>Não. O app emite as notas. O regime da empresa, o código do serviço e os impostos continuam sendo assunto do contador.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span class="marca"><img src="img/icone.svg" alt="" width="40" height="40">NF Agora</span>
+  <p>As telas são do projeto do aplicativo, com nomes, documentos e valores de exemplo. Podem mudar até o lançamento.</p>
+</footer>
+</body>
+</html>
